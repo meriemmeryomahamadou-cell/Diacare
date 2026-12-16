@@ -4,8 +4,9 @@
    الأخطاء ترجع كأكواد (مثلا 'wrong_credentials') والواجهة تترجمها.
    ========================================================== */
 
-// نفس عنوان الصفحة 
-const API_URL = location.port === '8000' ? '' : `http://${location.hostname}:8000`;
+// نفس عنوان الصفحة (إلا إذا كانت الواجهة على خادم تطوير منفصل مثل Live Server)
+const DEV_FRONT_PORTS = new Set(['5500', '5501', '3000', '5173', '8080']);
+const API_URL = DEV_FRONT_PORTS.has(location.port) ? `http://${location.hostname}:8000` : '';
 const TOKEN_KEY = 'diacare-token';
 
 function getToken() {
