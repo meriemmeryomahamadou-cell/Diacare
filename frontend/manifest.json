@@ -1,0 +1,16 @@
+{
+  "name": "DiaCare",
+  "short_name": "DiaCare",
+  "description": "Smart blood glucose meter scanner, meal carb tracker, insulin log, and daily/weekly/monthly diabetes analytics.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0E1D26",
+  "theme_color": "#123241",
+  "icons": [
+    {
+      "src": "img/meter.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

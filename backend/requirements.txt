@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+PyJWT
+pywebpush
+tzdata
+google-genai
+python-multipart
+python-dotenv
+pillow
+numpy
+rapidocr-onnxruntime

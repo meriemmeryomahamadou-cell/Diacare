@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+backend/diacare.db*
+backend/vapid_private.pem
+backend/uploads/
+backend/.env
